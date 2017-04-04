@@ -13,7 +13,8 @@ scala load class 的方式和 java 完全一样。
 > - ${JAVA_HOME}/jre/lib/ext/
 
 - App Class Loader
-> - -cp 目录下的所有 jar 和 class
+> -cp 目录下的所有 jar 和 class
+> - 得到当前的 ClassLoader, 特别是得到[当前的 cp 目录下的文件]()
 
 ### Class Loader 是如何引入类的
 
