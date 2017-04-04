@@ -5,3 +5,6 @@ Welcome to the spark wiki!
 
 
 ###  spark
+
+- spark streaming
+> - 从 kafka 读取消息，并把消息写入到 parquet 文件中。
