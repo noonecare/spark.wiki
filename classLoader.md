@@ -5,8 +5,14 @@ scala load class 的方式和 java 完全一样。
 ### java 用 classLoader 来 load class。 默认的 class loader 有三个
 
 - Bootstrap Class Loader
+> - 负责加载JDK中的核心类库，如：rt.jar、resources.jar、charsets.jar等
+> - ${JAVA_HOME}/jre/lib 和 ${JAVA_HOME}/jre/classes
+
 - Extension Class Loader
+> - ${JAVA_HOME}/jre/lib/ext/
+
 - App Class Loader
+> - -cp 目录下的所有 jar 和 class
 
 ### Class Loader 是如何引入类的
 
