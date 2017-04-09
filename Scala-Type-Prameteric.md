@@ -28,10 +28,18 @@ class Sort[-T] {}
 如果使用了 + 号，那么就不允许 set 一个类型为参数类型的变量
 如果使用了 - 号，那么就不运行 get 一个类型为参数类型的变量
 
+可以修改 MyStack 类中 T 为 +T, -T 印证我说的话
 
 
 
 ### UpperBound LowderBound
+
+UpperBound 和 LowerBound 就是定义一个类型，这个类型有上下界。
+
+比如 LowerBound 的意思是说，任何是下界的 super 的类。
+比如 UpperBound 的意思是说，任何是上界的 subtype 的类。
+
+
 
 ### Compound Type
 
