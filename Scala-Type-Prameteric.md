@@ -43,4 +43,6 @@ UpperBound 和 LowerBound 就是定义一个类型，这个类型有上下界。
 
 ### Compound Type
 
+A with B 表是继承自 A 和 B 的子类
+
 ### private[this]
