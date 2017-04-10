@@ -9,8 +9,8 @@ Welcome to the spark wiki!
 
 - RDD
 - DataFrame
-- key/value Pairs Partition
+- key/value Pairs(Partition)
 - Runing/Developing/Monitoring
-
-- spark streaming
+- Spark streaming
 > - [从 kafka 读取消息，并把消息写入到 parquet 文件中。其中我秒钟都读取 kafka 中的消息，但是每隔5分钟写一次数据。之所以这样做是为了避免产生过多的小文件。影响集群的性能。](https://github.com/noonecare/spark/tree/master/Hello%20Kafka)。
+- Spark MLlib
