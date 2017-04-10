@@ -3,6 +3,7 @@ Welcome to the spark wiki!
 ###  scala
 - scala 和 java
 - scala type parameterization
+- scala 并发
 
 ###  spark
 
