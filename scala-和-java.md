@@ -7,7 +7,9 @@
 关于路径问题，明显在命令行下更容易发现问题。
 
 - Java 运行时的 classpath。
-> - 
+> - CLASSPATH 环境变量
+> - -cp(-classpath)
+> - * 通配符
 
 - Java/Scala 包与路径的关系。
 > - 如果你要引入 a.b.c 资源， 那么 java 的 ClassLoader  遍历 ${directory_in_classpath}/a/b 目录去寻找 c。如果能找到引入到程序中，如果找不到报找不到资源（一般是类或者文件）的错误。（ ${directory_in_classpath} 是任何一个在 CLASSPATH 环境变量中的目录 ）
