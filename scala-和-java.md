@@ -16,7 +16,7 @@
 > - 请一定遵守包名与路径的对应关系。
 
 
-- 运行 Java/Scala  jar 包，可以解压 jar 包后在当前路径执行的区别。
+- 运行 Java/Scala  jar 包，和解压 jar 包后在当前路径执行的区别。
 > - 比如你要用 A jar 中的 a 文件，那么 a 文件的路径是 A!/a, 如果你没有解压是 A/a。 如果你执行：
 ```scala
 import java.io.File
