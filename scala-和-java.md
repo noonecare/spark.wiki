@@ -13,7 +13,7 @@
 > - 如果你要引入 a.b.c 资源， 那么 java 的 ClassLoader  遍历 ${directory_in_classpath}/a/b 目录去寻找 c。如果能找到引入到程序中，如果找不到报找不到资源（一般是类或者文件）的错误。（ ${directory_in_classpath} 是任何一个在 CLASSPATH 环境变量中的目录 ）
 >> - java a.b.c 一定是去 ${direcotry_in_classpath}/a/b 中去寻找 c 类。如果你没有把c类放到指定的${directory_in_classpath}/a/b 目录下，你就找不到这个类。
 >> - 在 java 中运行 this.getClassLoader().getResource("a.b.c") 一定是去 ${directory_in_classpath} 中需要 c， 如果找不到会报错。
-> - 请一定遵守包与路径的对应关系。
+> - 请一定遵守包名与路径的对应关系。
 
 
 - 运行 Java/Scala  jar 包，可以解压 jar 包后在当前路径执行的区别。
