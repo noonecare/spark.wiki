@@ -4,6 +4,7 @@ Welcome to the spark wiki!
 - scala 和 java
 - scala type parameterization
 - scala 并发
+- 写日志
 
 ###  spark
 
