@@ -140,3 +140,5 @@ class DomainPartitioner(partitionNum: Int) extends Partitioner{
 |mapPartitionsWithIndex()|Integer of partition number and iterator of the elemnets in that partition|Iterator of return elements|(Int, Iterator[T])=>Iterator[U]|
 |foreachPartition()|Iterator of the elements in that partition|nothing|Iterator[T]=>Unit|
 
+
+### [如何处理数据不平衡的问题](http://www.jasongj.com/spark/skew/)
