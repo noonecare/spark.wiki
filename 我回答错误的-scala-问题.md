@@ -40,6 +40,8 @@ In simple words, determining the type of a variable or expression or object etc 
 
 final class ?
 
+不能被继承的类称为 final class
+
 *******
 
 Like Java’s java.lang.Object class, what is the super class of all classes in Scala?
