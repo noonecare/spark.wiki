@@ -156,3 +156,8 @@ To support OOP principles, Scala team has avoided ‘static’ keyword. That’s
  What is Monad in Scala?
 
 A monad is an object that wraps another object. You pass the Monad mini-programs, i.e functions, to perform the data manipulation of the underlying object, instead of manipulating the object directly.  Monad chooses how to apply the program to the underlying object.
+
+*********
+Explain ‘Scala higher order’ functions?
+
+Scala allows the definition of higher order functions.  These are functions that take other functions as parameters, or whose result is a function.  In the following example, apply () function takes another function ‘f’ and a value ‘v’ and applies function to v.
