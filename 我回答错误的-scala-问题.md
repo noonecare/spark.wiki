@@ -14,3 +14,11 @@ Yes, Scala is a Pure Object-Oriented Programming Language because in Scala, ever
 Scala does not have primitive data types and also does not have static members.
 
 ******
+
+What is the Main drawback of Scala Language?
+
+Apart from many benefits of Scala, it has one major Drawback: Backward Compatibility Issue. If we want to upgrade to latest version of Scala, then we need to take care of changing some package names, class names, method or function names etc.
+
+For instance, If you are using old Scala version and your project is using BeanProperty annotation. It was available in “scala.reflect” like “scala.reflect.BeanProperty” in old versions. If we want to upgrade to new Scala versions, then we need to change this package from “scala.reflect” to “scala.beans”.
+
+*******
