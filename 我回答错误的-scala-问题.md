@@ -22,3 +22,8 @@ Apart from many benefits of Scala, it has one major Drawback: Backward Compatibi
 For instance, If you are using old Scala version and your project is using BeanProperty annotation. It was available in “scala.reflect” like “scala.reflect.BeanProperty” in old versions. If we want to upgrade to new Scala versions, then we need to change this package from “scala.reflect” to “scala.beans”.
 
 *******
+
+What is the main motto of Scala Language?（这个问题不重要，但是还是记住的好）
+
+Like Java’s Motto “Write Once Run Anywhere”, Scala has “Do More With Less” or “Do More With Less Code” Motto.
+“Do More With Less” means that we can develop more complex program or logic with less code.
