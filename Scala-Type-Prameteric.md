@@ -87,17 +87,13 @@ scala compiler 是如何做 variance check 的，我的了解是，对于所有�
 
 ***UpperBound LowderBound***
 
-A 是 B 的 subtype, 那么 Sort[A] 是 Sort[B] 的 subtype。
+```scala
+// T 是 U 的上界
+[U <: T]
+// T 是 U 的下界
+[U >: T]
+```
 
-这个逻辑很自然有时我们希望在编码时实现这个逻辑而不报 variance 的错误。这时候，你需要 UpperBound 和 LowerBound。
-
-举个例子：
-
-
-UpperBound 和 LowerBound 就是定义一个类型，这个类型有上下界。
-
-比如 LowerBound 的意思是说，任何是下界的 super 的类。
-比如 UpperBound 的意思是说，任何是上界的 subtype 的类。
 
 
 
