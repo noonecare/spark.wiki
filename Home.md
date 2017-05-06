@@ -5,7 +5,7 @@ Welcome to the spark wiki!
 - scala type parameterization
 - scala 并发
 - 写日志
-- scala Companion Object
+- scala Companion Object(Factory Method)
 ###  spark
 
 - RDD
