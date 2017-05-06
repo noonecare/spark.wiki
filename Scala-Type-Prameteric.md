@@ -94,7 +94,10 @@ scala compiler 是如何做 variance check 的，我的了解是，对于所有�
 [U >: T]
 ```
 
+定义 Type 参数时，可能会需要限制参数的取值范围，这时候，可以用 UpperBound 和 LowderBound。
 
+举个使用 UpperBound 的例子，写排序算法，希望排序算法对于所有定义了 Order 的类型都用。
+举个使用 LowerBound 的例子。感觉很少有需要用 Lowder Bound 的例子。
 
 
 ### Compound Type
