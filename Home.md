@@ -5,7 +5,7 @@ Welcome to the spark wiki!
 - scala type parameterization
 - scala 并发
 - 写日志
-- scala Companion Object(Factory Method)
+- [scala Companion Object(Factory Method)](https://www.youtube.com/watch?v=wW5aBFocoXQ)
 - scala object(singleton object)。object 指的是只有一个 instance 的类，定义 object 时，同时会初始化这个类（初始化为与类名同名的变量）。这使得 object 与 java, python 中的 object 不同，在 java/python 中 object 是根类型。
 ###  spark
 
