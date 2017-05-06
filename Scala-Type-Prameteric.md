@@ -1,4 +1,4 @@
-### Covariance
+### variance
 
 定义类，函数，方法的时候可以定义个 type 参数，相当于 C++ 中的模板类。比如
 
@@ -9,7 +9,7 @@ class Sort[T] {}
 这里自然引入问题： 如果 A 是 B 的 subtype, 那么 Sort[A] 是否是 Sort[B] 的 subtype。
 
 
-covariant
+***covariant***
 
 类型参数前面加上 + 号，比如
 ```scala
@@ -20,7 +20,7 @@ class Sort[+T] {}
 
 A 是 B 的 subtype 推出 Sort[A] 是 Sort[B] 的 subtype。
 
-nonvariant
+***nonvariant***
 
 scala 的默认行为，比如
 
@@ -31,7 +31,7 @@ class Sort[T] {}
 
 A 是 B 的 subtype 推不出 Sort[A] 是 Sort[B] 的 subtype。
 
-contravariant
+***contravariant***
 
 类型参数前面加上 - 号，比如
 
@@ -44,7 +44,7 @@ class Sort[-T] {}
 如果 A 是 B 的 subtype 推出 Sort[A] 是 Sort[B] 的 supertype。
 
 
-variance check
+***variance check***
 
 scala compiler 会自动检查 variance ， 防止写代码的人不小心犯错。
 
@@ -85,7 +85,7 @@ math.sqrt("Hello World")
 scala compiler 是如何做 variance check 的，我的了解是，对于所有用到 类型参数的位置，scala compiler 都会把这个位置，分类成 positive, negative, netural 之中的一类。positive position 参数只能是 covariant, negative position 只能是 concovariant, netural 都可以。但是具体 scala compiler 是如何分类的。我不知道，似乎也不重要。
 
 
-### UpperBound LowderBound
+***UpperBound LowderBound***
 
 A 是 B 的 subtype, 那么 Sort[A] 是 Sort[B] 的 subtype。
 
