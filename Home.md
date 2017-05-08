@@ -9,7 +9,7 @@ Design Motto: Do More With Less Code.
 
 ## 1.2 Function
 ### 1.2.1 byname parameter
-### 1.2.2 curried parameter
+### 1.2.2 curried parameter  ?
 ### 1.2.3 loop in a functional way
 ### 1.2.4 partial function
 ### 1.2.5 tail recursive
