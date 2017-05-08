@@ -52,9 +52,12 @@ Design Motto: Do More With Less Code.
 ### 1.8.5 Tuple pattern
 ### 1.8.6 wildcard _
 ### 1.8.7 variable bind @
-### 1.8.8 case pattern versus extractor
+### 1.8.8 Extractor
 
 ## 1.9 Implicit Conversions and Parameters
+### 1.9.1 Rules for implicits
+### 1.9.2 View Bounds
+### 1.9.3 When multiple conversions apply
 
 
 
