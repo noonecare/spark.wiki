@@ -61,3 +61,27 @@ Java提供了包含compare()和equals()两个方法的Comparator接口。compare
 
 Enumeration速度是Iterator的2倍，同时占用更少的内存。但是，Iterator远远比Enumeration安全，因为其他线程不能够修改正在被iterator遍历的集合里面的对象。同时，Iterator允许调用者删除底层集合里面的元素，这对Enumeration来说是不可能的。
 
+- Java 集合类框架的基本接口有哪些？
+> - Collection 代表一组对象
+> - Set 不包含重复的Collection.
+> - List 有顺序的 Collection.
+> - Map 把键映射为值，键不能重复。
+
+- 为什么集合类没有实现 Cloneable 和 Serializable 接口?
+
+- Comparable 和 Comparator 接口是干什么的， 列出他们的区别?
+
+- Enumeration 接口和 Iterator 接口的区别有哪些?
+
+- HashSet 和 TreeSet 的区别是什么？
+
+- System.gc() 和 Runtime.gc() 会做什么事情?
+
+- finallize()方法什么时候会被调用?
+
+- 如果对象的引用被置为 null, 垃圾收集器是否会自动释放对象所占的内存?
+
+- 串行收集器 和 吞吐量收集器的区别是什么?
+
+- JVM 的永久带是否会发生垃圾回收?
+
