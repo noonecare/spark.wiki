@@ -1,6 +1,6 @@
 scala 和 java 编译是相同的字节码。都运行在 JVM 上，本文简单介绍[虚拟机]()。 JVM 中主要包含这几部分： Class Loader, RunTime DATA AREA, EXECUTION ENGINE, NATIVE LIBRARY。
 
-## java 用 Class Loader 来 load class。 默认的 Class Loader 有三个
+## java 用 Class Loader load class。 默认的 Class Loader 有三个
 
 - Bootstrap Class Loader
 > - 最顶层的 class loader 没有 parent
