@@ -2,7 +2,6 @@
 ## 1. 1 scala 和 Java
 ### 1.1.1 scala 引用 java 中包
 ### 1.1.2 jvm 虚拟机
-### 1.1.3 maven/sbt 编译工具
 
 ## 1.2 Function
 
