@@ -41,7 +41,7 @@ Design Motto: Do More With Less Code.
 ### 1.4.11 imports
 ### 1.4.12 Implicit imports
 
-## 1.5 type parametric
+## 1.5 [type parametric](https://github.com/noonecare/spark/wiki/Scala-Type-Prameteric)
 ## 1.6 Concurrency
 ## 1.7 Collections API
 ## 1.8 Case Pattern
