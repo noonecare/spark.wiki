@@ -21,6 +21,7 @@ Design Motto: Do More With Less Code.
 ### 1.2.11 special function call forms
 ### 1.2.12 high order functions
 ### 1.2.13 function literal
+### 1.2.14 apply method in a function class
 
 ## 1.3 Control Abstraction
 ### 1.3.1 if
