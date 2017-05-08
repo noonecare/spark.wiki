@@ -43,6 +43,10 @@ Design Motto: Do More With Less Code.
 
 ## 1.5 [type parametric](https://github.com/noonecare/spark/wiki/Scala-Type-Prameteric)
 ## 1.6 Concurrency
+### 1.6.1 actor
+#### 1.6.1.1 Actor class and Actor trait
+#### 1.6.1.2 send and recieve message
+### 1.6.2 akka
 ## 1.7 Collections API
 ## 1.8 Case Pattern
 ### 1.8.1 value pattern
