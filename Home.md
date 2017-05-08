@@ -68,7 +68,8 @@ Design Motto: Do More With Less Code.
 ### 1.9.2 View Bounds
 #### 1.9.2.1 T <% Ordered[T] means T which can be treated as and Ordered[T]
 ### 1.9.3 When multiple conversions apply
-#### 1.9.3.1 
+#### 1.9.3.1 multiple implicit conversions can apply will cause a compile error
+#### 1.9.3.2 multiple implicit parameter can apply will use the first.
 
 
 
