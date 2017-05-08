@@ -1,8 +1,6 @@
-scala 和 java 一样是在 JVM 上执行的。
-scala load class 的方式和 java 完全一样。
+scala 和 java 编译是相同的字节码。都运行在 JVM 上，本文简单介绍[虚拟机]()。
 
-
-### java 用 classLoader 来 load class。 默认的 class loader 有三个
+## java 用 Class Loader 来 load class。 默认的 Class Loader 有三个
 
 - Bootstrap Class Loader
 > - 最顶层的 class loader 没有 parent
@@ -13,7 +11,7 @@ scala load class 的方式和 java 完全一样。
 > - ${JAVA_HOME}/jre/lib/ext/
 
 - App Class Loader
-> -cp 目录下的所有 jar 和 class
+> - cp 目录下的所有 jar 和 class
 > - 得到当前的 ClassLoader, 特别是得到[当前的 cp 目录下的文件]()
 
 ### Class Loader 是如何引入类的
