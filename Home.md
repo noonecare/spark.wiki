@@ -48,7 +48,13 @@ Design Motto: Do More With Less Code.
 #### 1.6.1.1 Actor class and Actor trait
 #### 1.6.1.2 send and recieve message
 ### 1.6.2 akka
-## 1.7 Collections API
+## 1.7 Basic Types and variable
+### 1.7.1 Collections API
+### 1.7.2 Hierarchy
+### 1.7.3 handy type and method
+#### 1.7.3.1 App trait
+#### 1.7.3.2 foreach method
+
 ## 1.8 Case Pattern
 ### 1.8.1 value pattern
 ### 1.8.2 type pattern
