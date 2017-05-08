@@ -13,15 +13,13 @@ Design Motto: Do More With Less Code.
 ### 1.2.3 loop in a functional way
 ### 1.2.4 partial function
 ### 1.2.5 tail recursive
-### 1.2.6 type targetting
-### 1.2.7 {} replace ()
-### 1.2.8 implicit parameter
-### 1.2.9 implicit conversion
-### 1.2.10 placeholder syntax
-### 1.2.11 special function call forms
-### 1.2.12 high order functions
-### 1.2.13 function literal
-### 1.2.14 apply method in a function class
+### 1.2.6 {} replace ()
+### 1.2.7 implicit parameter
+### 1.2.8 implicit conversion
+### 1.2.9 special function call forms
+### 1.2.10 high order functions
+### 1.2.11 function literal
+### 1.2.12 apply method in a function class
 
 ## 1.3 Control Abstraction
 ### 1.3.1 if
