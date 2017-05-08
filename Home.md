@@ -29,9 +29,9 @@ Design Motto: Do More With Less Code.
 ### 1.3.5 writing new control structures
 
 ## 1.4 Class and Object
-### 1.4.1 access control(private, protected, combine object)
+### 1.4.1 access control(private, protected, [combine object](https://www.youtube.com/watch?v=wW5aBFocoXQ))
 ### 1.4.2 Singleton
-### 1.4.3 Factory method
+### 1.4.3 [Factory method](https://www.youtube.com/watch?v=wW5aBFocoXQ)
 ### 1.4.5 trait
 ### 1.4.6 extending classes
 ### 1.4.7 overriding methods and fields
@@ -56,8 +56,6 @@ Design Motto: Do More With Less Code.
 
 ## 1.9 Implicit Conversions and Parameters
 
-- [scala Companion Object(Factory Method)](https://www.youtube.com/watch?v=wW5aBFocoXQ)
-- scala object(singleton object)。object 指的是只有一个 instance 的类，定义 object 时，同时会初始化这个类（初始化为与类名同名的变量）。这使得 object 与 java, python 中的 object 不同，在 java/python 中 object 是根类型。
 
 
 # 2 spark
