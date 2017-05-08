@@ -19,7 +19,8 @@ Design Motto: Do More With Less Code.
 ### 1.2.9 implicit conversion
 ### 1.2.10 placeholder syntax
 ### 1.2.11 special function call forms
-### 1.2.12 first-class functions high order functions
+### 1.2.12 high order functions
+### 1.2.13 lambda expression and it's shortcut form
 
 ## 1.3 Control Abstraction
 ### 1.3.1 if
