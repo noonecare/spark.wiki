@@ -60,9 +60,15 @@ Design Motto: Do More With Less Code.
 ### 1.8.8 Extractor
 
 ## 1.9 Implicit Conversions and Parameters
-### 1.9.1 Rules for implicits
+### 1.9.1 Rules for implicit
+#### 1.9.1.1 Marking Rule: Only definitions marked implicit are available.
+#### 1.9.1.2 Scope Rule: An inserted implicit conversion must be in scope as a single identifier, or be associated with the source or target type of the conversion. 
+#### 1.9.1.3 One-at-a-time Rule: Only one implicit is tried.
+#### 1.9.1.4 Explicits-First Rule: Whenever code type checks as it is written, no implicits are attempted.
 ### 1.9.2 View Bounds
+#### 1.9.2.1 T <% Ordered[T] means T which can be treated as and Ordered[T]
 ### 1.9.3 When multiple conversions apply
+#### 1.9.3.1 
 
 
 
