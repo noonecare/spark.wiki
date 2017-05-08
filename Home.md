@@ -71,7 +71,7 @@ Design Motto: Do More With Less Code.
 #### 1.9.3.1 multiple implicit conversions can apply will cause a compile error
 #### 1.9.3.2 multiple implicit parameter can apply will use the first.
 
-
+## 1.10 Annotations
 
 # 2 spark
 
