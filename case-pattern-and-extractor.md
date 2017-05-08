@@ -1,4 +1,4 @@
-是否 match 有 extractor 的 apply/unapply method 决定。
+是否 match 由 extractor 的 apply/unapply method 决定。
 
 - apply/unapply (参数个数固定)
 
