@@ -20,5 +20,6 @@ scala 和 java 编译是相同的字节码。都运行在 JVM 上，本文简单
 
 这个方式成为**双亲委托**
 
-### 对于 Class Loader 最常用的操作，就是找出 class path 下的文件。比如你把配置文件放在 classpath 中，通过 ClassLoader 搞到配置文件的内容。
+### Class Loader 最常用的操作
+> - 找出 class path 下的文件。比如你把配置文件放在 classpath 中，通过 ClassLoader 搞到配置文件的内容。
  
