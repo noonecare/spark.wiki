@@ -48,7 +48,12 @@ Design Motto: Do More With Less Code.
 ### 1.8.1 value pattern
 ### 1.8.2 type pattern
 ### 1.8.3 guide pattern
-### 1.8.4 
+### 1.8.4 List pattern
+### 1.8.5 Tuple pattern
+### 1.8.6 wildcard _
+### 1.8.7 variable bind @
+### 1.8.8 case pattern versus extractor
+
 ## 1.9 Implicit Conversions and Parameters
 
 - [scala Companion Object(Factory Method)](https://www.youtube.com/watch?v=wW5aBFocoXQ)
