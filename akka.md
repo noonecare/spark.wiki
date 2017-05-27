@@ -9,7 +9,7 @@ akka 中重要的概念以及问题：
 > - properties of an Actor
 
 
-
+- Find Your Actor
 
 - message
 > - [message 是传递给 ActorRef 的，不是传给 Actor 的](https://stackoverflow.com/questions/20497670/value-is-not-a-member-of-actor)
