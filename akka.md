@@ -28,6 +28,15 @@ akka 中重要的概念以及问题：
 - Actor references
 
 
+- Supervisor
+- Router
+- Dispatcher and MailBox
+- NetWork IO 
+- Multi-Node and Remote Actors
+- Agents
+- DataFlow
+- 
+
 **Program reactively**
 
 - Test && Debug
