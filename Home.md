@@ -31,7 +31,7 @@ Design Motto: Do More With Less Code.
 ### 1.4.2 Singleton
 ### 1.4.3 [Factory method](https://www.youtube.com/watch?v=wW5aBFocoXQ)
 ### 1.4.5 trait
-### 1.4.6 extending classes
+### 1.4.6 extending classes (final class 是不能被 extends 的 class, sealed class 是只能在当前文件中被 extends 的class)
 ### 1.4.7 overriding methods and fields
 ### 1.4.8 invoking superclass method
 ### 1.4.9 final members
