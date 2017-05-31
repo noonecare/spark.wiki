@@ -27,7 +27,7 @@ Design Motto: Do More With Less Code.
 ### 1.3.5 writing new control structures
 
 ## 1.4 Class and Object
-### 1.4.1 access control(private, protected, [combine object](https://www.youtube.com/watch?v=wW5aBFocoXQ))
+### 1.4.1 access control(private, protected, [companion object](https://www.youtube.com/watch?v=wW5aBFocoXQ))
 ### 1.4.2 Singleton
 ### 1.4.3 [Factory method](https://www.youtube.com/watch?v=wW5aBFocoXQ)
 ### 1.4.5 trait
