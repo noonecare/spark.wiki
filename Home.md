@@ -88,7 +88,8 @@ Design Motto: Do More With Less Code.
 ### 2.5 Spark Streaming
 ### 2.6 Develop and Deploy
 ### 2.7 MLlib
-
+### 2.8 implementation
+#### 2.8.1 netty: 任何分布式的系统都会用到 RPC 或者 RESTFUl API， Spark 用 netty 实现 RPC。最近[我学习了一下 netty](https://waylau.com/essential-netty-in-action/NETTY%20BY%20EXAMPLE/Broadcasting%20events%20with%20UDP.html)。
 
 # Use Cases
 
