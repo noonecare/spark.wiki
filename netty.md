@@ -9,8 +9,13 @@ socket 通信是复杂的过程，其中如何保证在有限资源下，及时�
 重要的组件，组件之间是如何协作的
 
 netty 中重要的组件有：
+
     - transport
+
     - EventLoop, EventLoop Group
+
     - ChannelHandler
+    - ByteBuf
+
 
 有趣的例子
