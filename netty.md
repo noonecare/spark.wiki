@@ -14,7 +14,7 @@ netty 中重要的组件有：
 
     - EventLoop, EventLoop Group
 
-    - ChannelHandler
+    - ChannelHandler, ChannelHandlerInitinalizer
     - ByteBuf
 
 
