@@ -1,1 +1,0 @@
-scala test 的标准 maven 插件是 scalatest-maven-plugin。 [不过 scalatest-maven-plugin 要支持中文，需要指定编码, 指定之后才能把中文写入到测试报告中](https://stackoverflow.com/questions/23604442/scalatest-report-encoding)。
